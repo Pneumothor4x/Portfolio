@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kim Beringuel – Computer Engineering Student</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="#home" aria-label="Home">K</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#home" class="on">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button class="theme" id="theme" type="button">Theme</button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero" id="home">
+      <div>
+        <h1>I’m Kim</h1>
+        <h4>a computer engineer student</h4>
+        <a class="btn" href="#contact">Contact me</a>
+        <ul class="social" aria-label="Social links">
+          <li>
+            <a href="https://mail.google.com/mail/?view=cm&amp;to=kimberinguel06@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email">
+              <svg viewBox="0 0 24 24" style="fill:none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Pneumothor4x" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/leukemia.x" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/@okayyy-bj7hj" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="photo">
+        <img src="Images/Portrait/Portrait.png" alt="Photo of Kim Beringuel">
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="head reveal"><h2>About</h2></div>
+      <div class="txt reveal">
+        <p>Computer engineering student in Saint Bernard. I love digging into how systems work under the hood, whether that means debugging low-level code, dissecting old hardware, or optimizing performance across devices.</p>
+        <a class="btn alt" href="#contact">Learn more</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats-strip" aria-label="At a glance">
+    <div class="wrap stats">
+      <div class="stat reveal"><b data-stat="certs">0</b><span>Certificates earned</span></div>
+      <div class="stat reveal"><b data-stat="providers">0</b><span>Learning providers</span></div>
+      <div class="stat reveal"><b data-stat="focus">0</b><span>Focus areas</span></div>
+    </div>
+  </section>
+
+  <!-- ===== WHAT I DO ===== -->
+  <section class="about" id="services">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>What I do</h2>
+        <p>The areas I’m focused on and want to grow in professionally.</p>
+      </div>
+
+      <div class="services">
+        <article class="service reveal">
+          <span class="ico">01</span>
+          <h3>Network setup and support</h3>
+          <p>Designing, simulating and troubleshooting small networks.</p>
+        </article>
+        <article class="service reveal">
+          <span class="ico">02</span>
+          <h3>Security analysis</h3>
+          <p>Monitoring, incident handling and finding vulnerabilities before they’re exploited.</p>
+        </article>
+        <article class="service reveal">
+          <span class="ico">03</span>
+          <h3>Hardware and IoT</h3>
+          <p>Taking devices apart to understand them, and building connected prototypes.</p>
+        </article>
+        <article class="service reveal">
+          <span class="ico">04</span>
+          <h3>Software development</h3>
+          <p>Writing low-level and application code, and tuning performance across devices.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>My projects</h2>
+        <p>Certificates I’ve earned, apps I’ve built and hardware projects I’ve worked on.</p>
+      </div>
+
+      <!-- main tabs -->
+      <div class="filters" id="mainTabs" role="group" aria-label="Filter projects">
+        <button class="chip on" type="button" data-filter="all">All</button>
+        <button class="chip" type="button" data-filter="certificates">Certificates</button>
+        <button class="chip" type="button" data-filter="apps">Apps</button>
+        <button class="chip" type="button" data-filter="hardware">Hardware</button>
+      </div>
+
+      <!-- certificate sub-tabs (only visible when Certificates is selected) -->
+      <div class="filters sub" id="certTabs" role="group" aria-label="Filter certificates" hidden>
+        <button class="chip on" type="button" data-provider="all">All certificates</button>
+        <button class="chip" type="button" data-provider="cisco">Cisco</button>
+        <button class="chip" type="button" data-provider="coursera">Coursera</button>
+      </div>
+
+      <div class="overview" id="overview"></div>
+      <div class="grid" id="grid">
+
+        <!-- ===== CERTIFICATES: CISCO ===== -->
+        <article class="card cert" data-category="certificates" data-provider="cisco" data-featured>
+          <a class="thumb" href="Images/Certificates/Cisco/Cisco Packet Tracer - Practical-1.png" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Certificates/Cisco/Cisco Packet Tracer - Practical-1.png" alt="Cisco Packet Tracer certificate" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Cisco</span>
+            <h3>Cisco Packet Tracer – Practical</h3>
+            <p>Hands-on networking practice completed through Cisco Networking Academy.</p>
+          </div>
+        </article>
+
+        <article class="card cert" data-category="certificates" data-provider="cisco">
+          <a class="thumb" href="Images/Certificates/Cisco/Digital Safety and Security Awareness-1.png" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Certificates/Cisco/Digital Safety and Security Awareness-1.png" alt="Digital Safety and Security Awareness certificate" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Cisco</span>
+            <h3>Digital Safety and Security Awareness</h3>
+            <p>Completed through Cisco Networking Academy.</p>
+          </div>
+        </article>
+
+        <article class="card cert" data-category="certificates" data-provider="cisco">
+          <a class="thumb" href="Images/Certificates/Cisco/IoT and Digital Transformation - Skills-1.png" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Certificates/Cisco/IoT and Digital Transformation - Skills-1.png" alt="IoT and Digital Transformation certificate" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Cisco</span>
+            <h3>IoT and Digital Transformation – Skills</h3>
+            <p>Completed through Cisco Networking Academy.</p>
+          </div>
+        </article>
+
+        <article class="card cert" data-category="certificates" data-provider="cisco">
+          <a class="thumb" href="Images/Certificates/Cisco/Modern AI - Personal-1.png" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Certificates/Cisco/Modern AI - Personal-1.png" alt="Modern AI certificate" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Cisco</span>
+            <h3>Modern AI – Personal</h3>
+            <p>Completed through Cisco Networking Academy.</p>
+          </div>
+        </article>
+
+        <article class="card cert" data-category="certificates" data-provider="cisco">
+          <a class="thumb" href="Images/Certificates/Cisco/Network Support and Security - Professional-1.png" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Certificates/Cisco/Network Support and Security - Professional-1.png" alt="Network Support and Security certificate" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Cisco</span>
+            <h3>Network Support and Security – Professional</h3>
+            <p>Completed through Cisco Networking Academy.</p>
+          </div>
+        </article>
+
+        <!-- ===== CERTIFICATES: COURSERA ===== -->
+        <article class="card cert" data-category="certificates" data-provider="coursera" data-featured>
+          <a class="thumb" href="Images/Certificates/Coursera/Coursera IAK5MNGGUQ6J - CompTIA Cybersecurity Analyst (CySA+) CS0-003-1.png" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Certificates/Coursera/Coursera IAK5MNGGUQ6J - CompTIA Cybersecurity Analyst (CySA+) CS0-003-1.png" alt="CompTIA CySA+ certificate" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Coursera</span>
+            <h3>CompTIA Cybersecurity Analyst (CySA+) CS0-003</h3>
+            <p>Completed on Coursera.</p>
+          </div>
+        </article>
+
+        <article class="card cert" data-category="certificates" data-provider="coursera" data-featured>
+          <a class="thumb" href="Images/Certificates/Coursera/Coursera 6DP5473FRASR - Reporting and Communication-1.png" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Certificates/Coursera/Coursera 6DP5473FRASR - Reporting and Communication-1.png" alt="Reporting and Communication certificate" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Coursera</span>
+            <h3>Reporting and Communication</h3>
+            <p>Completed on Coursera.</p>
+          </div>
+        </article>
+
+        <article class="card cert" data-category="certificates" data-provider="coursera">
+          <a class="thumb" href="Images/Certificates/Coursera/Coursera DPW693OXECXE - Incident Response and Management-1.png" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Certificates/Coursera/Coursera DPW693OXECXE - Incident Response and Management-1.png" alt="Incident Response and Management certificate" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Coursera</span>
+            <h3>Incident Response and Management</h3>
+            <p>Completed on Coursera.</p>
+          </div>
+        </article>
+
+        <article class="card cert" data-category="certificates" data-provider="coursera">
+          <a class="thumb" href="Images/Certificates/Coursera/Coursera N43H3XKKX6RZ - Security Operations-1.png" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Certificates/Coursera/Coursera N43H3XKKX6RZ - Security Operations-1.png" alt="Security Operations certificate" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Coursera</span>
+            <h3>Security Operations</h3>
+            <p>Completed on Coursera.</p>
+          </div>
+        </article>
+
+        <article class="card cert" data-category="certificates" data-provider="coursera">
+          <a class="thumb" href="Images/Certificates/Coursera/Coursera Q7ANRQ1R6PYS - Certification Exam-1.png" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Certificates/Coursera/Coursera Q7ANRQ1R6PYS - Certification Exam-1.png" alt="Certification Exam certificate" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Coursera</span>
+            <h3>Certification Exam</h3>
+            <p>Completed on Coursera.</p>
+          </div>
+        </article>
+
+        <article class="card cert" data-category="certificates" data-provider="coursera">
+          <a class="thumb" href="Images/Certificates/Coursera/Coursera XZBU08KPPJ1R - Vulnerability Management-1.png" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Certificates/Coursera/Coursera XZBU08KPPJ1R - Vulnerability Management-1.png" alt="Vulnerability Management certificate" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Coursera</span>
+            <h3>Vulnerability Management</h3>
+            <p>Completed on Coursera.</p>
+          </div>
+        </article>
+
+        <!-- ===== APPS ===== -->
+        <article class="card" data-category="apps">
+          <a class="thumb" href="Images/Hardware Projects/Thesis/946718418_1857581912176374_974362821778834017_n.png" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Hardware Projects/Thesis/946718418_1857581912176374_974362821778834017_n.png" alt="Screenshot of app 1" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">App</span>
+            <h3>Commuter App</h3>
+            <p>The commuter app is a Flutter-based mobile app that lets commuters on the Silago-Sogod route see where the shuttle van is, when it will reach them, and whether it still has room, before they leave home or while they wait by the road.</p>
+            <ul class="tags"><li>MySQL</li><li>VSCode</li></ul>
+          </div>
+        </article>
+
+        <article class="card" data-category="apps">
+          <a class="thumb" href="Images/Software Apps/Idle Evolution/idle-evolution-logo.svg" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Software Apps/Idle Evolution/idle-evolution-logo.svg" alt="Screenshot of app 2" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">App</span>
+            <h3>Idle Evolution</h3>
+            <p>Idle Evolution is a cozy, hand-drawn idle game about building a world from nothing. You begin with a few humble elements: water, fire, earth and air. Combine them, discover what they become, and watch your little world grow while you relax.</p>
+            <ul class="tags"><li>HTML</li><li>SVG</li></ul>
+          </div>
+        </article>
+
+        <!-- ===== HARDWARE ===== -->
+        <article class="card" data-category="hardware">
+          <a class="thumb" href="Images/Hardware Projects/SmartSip - Smart Dispenser/701888823_1013089567814897_1025242444064227086_n (1).jpg" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Hardware Projects/SmartSip - Smart Dispenser/701888823_1013089567814897_1025242444064227086_n (1).jpg" alt="Hardware project 1" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Hardware</span>
+            <h3>SmartSip: An Intelligent Water Dispenser</h3>
+            <p>SmartSip is a smart water dispenser developed by Group 2 of the Computer Engineering program, presented at the ICpEP RB7 REGCON. It combines everyday hardware with embedded electronics to make drinking water more convenient, hygienic, and efficient.</p>
+            <ul class="tags"><li>ESP32</li><li>Arduino</li></ul>
+          </div>
+        </article>  
+
+        <article class="card" data-category="hardware">
+          <a class="thumb" href="Images/Hardware Projects/Sumobot/676887734_1171943678317869_1605184886536521129_n (1).jpg" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Hardware Projects/Sumobot/676887734_1171943678317869_1605184886536521129_n (1).jpg" alt="Hardware project 2" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Hardware</span>
+            <h3>Sumobot</h3>
+            <p>A sumo robot designed and built by our team for the robotics competition.</p>
+            <ul class="tags"><li>Sensors</li><li>Robotics</li></ul>
+          </div>
+        </article>
+
+        <article class="card" data-category="hardware">
+          <a class="thumb" href="Images/Hardware Projects/Thesis/948589061_1514536633885808_1190817170466394049_n.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="Images/Hardware Projects/Thesis/948589061_1514536633885808_1190817170466394049_n.jpg" alt="Hardware project 3" loading="lazy">
+          </a>
+          <div class="in">
+            <span class="badge">Hardware</span>
+            <h3>Thesis Project</h3>
+            <p>The Smart Mobile Tracking and Pickup Request System is a connected platform that lets commuters and drivers see each other on the road. It tells commuters when a shuttle van will reach them and whether it has room, and it tells drivers where commuters are waiting. It was built for the Silago-Sogod shuttle van route in Southern Leyte.</p>
+            <ul class="tags"><li>Sensors</li><li>Robotics</li></ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="about" id="education">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Education &amp; learning</h2>
+        <p>Where I study and the certifications I’ve completed along the way.</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <time>2023 – Present</time>
+          <h3>BS Computer Engineering</h3>
+          <p>Southern Leyte State University</p>
+        </li>
+        <li class="reveal">
+          <time>2026</time>
+          <h3>Cisco Networking Academy certifications</h3>
+          <p>Packet Tracer, network support and security, IoT, digital safety and Modern AI.</p>
+        </li>
+        <li class="reveal">
+          <time>2026</time>
+          <h3>Coursera cybersecurity certifications</h3>
+          <p>Security operations, incident response, vulnerability management and CompTIA CySA+.</p>
+        </li>
+        <li class="reveal">
+          <time>2021 - 2023</time>
+          <h3>Senior high school</h3>
+          <p>San Juan National High School</p>
+        </li>
+        <li class="reveal">
+          <time>2017 - 2021</time>
+          <h3>Junior high school</h3>
+          <p>Tambis National High School</p>
+        </li>
+        <li class="reveal">
+          <time>2011 - 2017</time>
+          <h3>Elementary school</h3>
+          <p>MAHIKA Elementary School</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="touch" id="contact">
+    <div class="wrap">
+      <div class="head reveal"><h2>Let’s get in touch</h2></div>
+      <p>My inbox is always open. Whether you have a question or just want to say hi, I’ll reply as soon as I can.</p>
+      <p class="avail"><i></i>Open to internships and collaborations</p>
+      <div>
+        <button class="btn" id="copyMail" type="button" data-email="kimberinguel06@gmail.com">Copy my email</button>
+      </div>
+      <ul class="social" aria-label="Social links">
+        <li>
+          <a href="https://mail.google.com/mail/?view=cm&amp;to=kimberinguel06@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email">
+            <svg viewBox="0 0 24 24" style="fill:none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Pneumothor4x" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.facebook.com/leukemia.x" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/@okayyy-bj7hj" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <nav class="foot-nav" aria-label="Footer">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <p>© 2026 Kim R. Beringuel. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
